@@ -13,7 +13,7 @@ redirect_from:
 Education
 =========
 
-* PhD in Computer Science, National University of Singapore, 2020 - Current
+* PhD in Computer Science, National University of Singapore, 2020 - 2026
 * M.S. in Energy Systems, Skolkovo Institute of Science and Technology
 * B.S. in Finance and Mathematics, New York University
 

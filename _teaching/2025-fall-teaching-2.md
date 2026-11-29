@@ -8,7 +8,7 @@ date: 2025-07-07
 location: "Singapore, Singapore"
 ---
 
-As a teaching assistant, I will teach weekly tutorials of GEI1000 Computational Thinking for AY2025/2026 Semester 1.
+As a teaching assistant, I taught weekly tutorials of GEI1000 Computational Thinking for AY2025/2026 Semester 1.
 
 Contents of GEI1000
 ======
