@@ -8,7 +8,7 @@ date: 2025-07-07
 location: "Singapore, Singapore"
 ---
 
-As a lecturer, I co-taught Introduction to Programming for AY2025/2026 Term 1.
+As a lecturer, I co-taught Introduction to Programming in AY2025/2026 (Term 1).
 
 Contents of Introduction to Programming
 ======
